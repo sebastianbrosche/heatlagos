@@ -62,11 +62,14 @@ function loadAttendance(classId: number): AttendanceMap {
   return {};
 }
 
-function saveAttendance(classId: number, state: AttendanceMap) {
+function saveAttendance(classId: number, state: AttendanceMap): boolean {
   try {
-    localStorage.setItem(storageKey(classId), JSON.stringify(state));
+    const raw = JSON.stringify(state);
+    localStorage.setItem(storageKey(classId), raw);
+    // Read back so the switch only ever shows a state that is really saved.
+    return localStorage.getItem(storageKey(classId)) === raw;
   } catch {
-    /* ignore */
+    return false;
   }
 }
 
@@ -162,6 +165,7 @@ export default function CheckinClient() {
   const [attendees, setAttendees] = useState<Attendee[]>([]);
   const [waitlist, setWaitlist] = useState<Attendee[]>([]);
   const [attendance, setAttendance] = useState<AttendanceMap>({});
+  const [saveError, setSaveError] = useState<string | null>(null);
   const [loadingList, setLoadingList] = useState(true);
   const [loadingClass, setLoadingClass] = useState(false);
   const [addingId, setAddingId] = useState<string | null>(null);
@@ -457,14 +461,20 @@ export default function CheckinClient() {
 
   const toggle = (userId: string) => {
     if (!currentClass) return;
-    setAttendance((prev) => {
-      const next = {
-        ...prev,
-        [userId]: prev[userId] === "present" ? "missing" : "present",
-      } as AttendanceMap;
-      saveAttendance(currentClass.id, next);
-      return next;
-    });
+    // Flip from the saved state, not from what is on screen.
+    const saved = { ...attendance, ...loadAttendance(currentClass.id) };
+    const next: AttendanceMap = {
+      ...saved,
+      [userId]: saved[userId] === "present" ? "missing" : "present",
+    };
+    if (saveAttendance(currentClass.id, next)) {
+      setSaveError(null);
+      setAttendance(next);
+    } else {
+      // Save failed: keep showing the real saved state.
+      setSaveError("Could not save. Nothing changed. Try again.");
+      setAttendance(loadAttendance(currentClass.id));
+    }
   };
 
   const addToClass = async (
@@ -524,7 +534,7 @@ export default function CheckinClient() {
     let p = 0;
     let m = 0;
     for (const a of attendees) {
-      if ((attendance[a.userId] || "missing") === "present") p++;
+      if (attendance[a.userId] === "present") p++;
       else m++;
     }
     return { present: p, missing: m };
@@ -846,27 +856,69 @@ export default function CheckinClient() {
           color: var(--text-secondary);
         }
         .checkin-status {
-          padding: 8px 18px;
+          display: inline-flex;
+          align-items: center;
+          justify-content: flex-end;
+          gap: 12px;
+          min-height: 52px;
+          min-width: 150px;
+          padding: 6px 6px 6px 16px;
           border: none;
           border-radius: 999px;
-          font-size: 13px;
+          background: transparent;
+          font-size: 15px;
           font-weight: 600;
           font-family: inherit;
           cursor: pointer;
-          min-width: 96px;
           flex-shrink: 0;
-          transition: background 0.15s, color 0.15s;
+          -webkit-tap-highlight-color: transparent;
+          touch-action: manipulation;
         }
         .checkin-status.present {
-          background: var(--present-bg);
           color: var(--present);
         }
         .checkin-status.missing {
-          background: var(--missing-bg);
           color: var(--missing);
         }
-        .checkin-status:hover {
-          filter: brightness(1.08);
+        .checkin-switch-track {
+          position: relative;
+          width: 64px;
+          height: 36px;
+          border-radius: 999px;
+          flex-shrink: 0;
+          transition: background 0.15s;
+        }
+        .checkin-status.present .checkin-switch-track {
+          background: #10b981;
+        }
+        .checkin-status.missing .checkin-switch-track {
+          background: #ef4444;
+        }
+        .checkin-switch-knob {
+          position: absolute;
+          top: 3px;
+          left: 3px;
+          width: 30px;
+          height: 30px;
+          border-radius: 50%;
+          background: #fff;
+          box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+          transition: transform 0.15s;
+        }
+        .checkin-status.present .checkin-switch-knob {
+          transform: translateX(28px);
+        }
+        .checkin-status:focus-visible {
+          outline: 2px solid var(--present);
+          outline-offset: 2px;
+        }
+        .checkin-save-error {
+          margin: 0 0 10px;
+          padding: 10px 14px;
+          border-radius: var(--radius);
+          background: var(--missing-bg);
+          color: var(--missing);
+          font-size: 14px;
         }
         .checkin-empty,
         .checkin-error,
@@ -1163,8 +1215,15 @@ export default function CheckinClient() {
                   </div>
                 ) : (
                   <div className="checkin-list">
+                    {saveError ? (
+                      <div className="checkin-save-error" role="alert">
+                        {saveError}
+                      </div>
+                    ) : null}
                     {attendees.map((a) => {
-                      const status = attendance[a.userId] || "missing";
+                      const status =
+                        attendance[a.userId] === "present" ? "present" : "missing";
+                      const isPresent = status === "present";
                       return (
                         <div className="checkin-item" key={a.userId}>
                           <div className="checkin-avatar">
@@ -1180,13 +1239,18 @@ export default function CheckinClient() {
                           </div>
                           <button
                             type="button"
+                            role="switch"
+                            aria-checked={isPresent}
                             className={`checkin-status ${status}`}
                             onClick={() => toggle(a.userId)}
-                            aria-label={`Mark ${a.name} ${
-                              status === "present" ? "missing" : "present"
-                            }`}
+                            aria-label={`${a.name} present`}
                           >
-                            {status === "present" ? "Present" : "Missing"}
+                            <span className="checkin-switch-label">
+                              {isPresent ? "Present" : "Missing"}
+                            </span>
+                            <span className="checkin-switch-track" aria-hidden="true">
+                              <span className="checkin-switch-knob" />
+                            </span>
                           </button>
                         </div>
                       );
