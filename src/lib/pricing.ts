@@ -57,6 +57,14 @@ export const PLANS: Plan[] = [
     href: "https://backoffice.bsport.io/customer/payment/pass/751566/?membership=5821&force=true",
   },
   {
+    id: "cta-3for30",
+    name: "3 Classes for 30€",
+    price: "30€",
+    description: "Three classes for 30€. A simple way to try Heat.",
+    note: "3 classes / valid 3 months",
+    href: "https://backoffice.bsport.io/customer/payment/pass/808306/?membership=5821",
+  },
+  {
     id: "cta-12month",
     name: "12 Month Membership",
     price: "125€",
