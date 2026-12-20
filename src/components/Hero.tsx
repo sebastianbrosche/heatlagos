@@ -77,7 +77,7 @@ export default function Hero() {
           </h1>
           <div className="mt-6 text-sm text-foreground/90">
             <p className="font-semibold">
-              If you are curious about our classes, start with our 3 classes for 30€ offer: 10€ per class, valid 3 months.
+              If you are curious about our classes, start with our one-time 3 classes for 30€ intro offer: 10€ per class, valid 3 months.
             </p>
           </div>
           <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -118,7 +118,7 @@ export default function Hero() {
           </h1>
           <div className="mt-6 max-w-xl text-base text-foreground/90 lg:text-lg">
             <p className="font-semibold">
-              If you are curious about our classes, start with our 3 classes for 30€ offer: 10€ per class, valid 3 months.
+              If you are curious about our classes, start with our one-time 3 classes for 30€ intro offer: 10€ per class, valid 3 months.
             </p>
           </div>
           <div className="mt-10 flex flex-wrap items-center gap-4">

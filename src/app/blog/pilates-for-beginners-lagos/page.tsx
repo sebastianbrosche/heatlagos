@@ -201,7 +201,7 @@ export default function PilatesForBeginnersLagos() {
       <section>
         <h2>How to book your first class</h2>
         <p>
-          The easiest way to start is our 3 classes for 30€ offer. This
+          The easiest way to start is our one-time 3 classes for 30€ intro offer. This
           gives you three classes (Pilates, Sculpt, Yoga, Mobility or Recovery)
           for 10€ each, valid 3 months. It is a simple way for new members who want
           to try the studio before committing.

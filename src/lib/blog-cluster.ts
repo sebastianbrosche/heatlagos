@@ -29,7 +29,7 @@ export const LANDINGS = {
   },
   intro: {
     href: "/book",
-    label: "3 classes for 30€ offer",
+    label: "one-time 3 classes for 30€ intro offer",
   },
   blog: {
     href: "/blog",

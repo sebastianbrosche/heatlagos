@@ -198,7 +198,7 @@ export default function Page() {
               than traditional hot yoga.
             </li>
             <li>
-              <strong>Booking:</strong> drop in once, start with the 3 classes for 30€ offer, buy a 10-class pack, take a Vacation Week pass,
+              <strong>Booking:</strong> drop in once, start with the one-time 3 classes for 30€ intro offer, buy a 10-class pack, take a Vacation Week pass,
               or join a monthly membership.
             </li>
           </ul>
@@ -208,7 +208,7 @@ export default function Page() {
           <h2>How to start</h2>
           <p>
             If you have never been to a heated class, the easiest place to
-            begin is the 3 classes for 30€ offer: three classes for 30€ (10€ per class), valid 3 months, so you can find which formats fit your body. From
+            begin is the one-time 3 classes for 30€ intro offer: three classes for 30€ (10€ per class), valid 3 months, so you can find which formats fit your body. From
             there, most people settle into a monthly membership
             and use Heat as their year-round routine.
           </p>

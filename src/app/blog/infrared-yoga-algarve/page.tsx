@@ -137,7 +137,7 @@ export default function InfraredYogaAlgarve() {
           modifications for every level.
         </p>
         <p>
-          <strong>Price:</strong> 3 classes for 30€ (10€ per class, valid 3 months).
+          <strong>Price:</strong> 3 classes for 30€, one-time intro offer for new clients (10€ per class, valid 3 months).
           Drop-in 22 EUR. Vacation Week 59 EUR for 7 days. Monthly
           memberships from 95 EUR.
         </p>

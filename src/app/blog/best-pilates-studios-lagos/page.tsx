@@ -96,7 +96,7 @@ export default function BestPilatesStudiosLagos() {
           movements more accessible and the teachers offer modifications.
         </p>
         <p>
-          <strong>Price:</strong> 3 classes for 30€ (10€ per class, valid 3 months). Drop-in
+          <strong>Price:</strong> 3 classes for 30€, one-time intro offer for new clients (10€ per class, valid 3 months). Drop-in
           €22. Vacation Week €59 for 7 days. Monthly memberships from €95.
         </p>
         <p>

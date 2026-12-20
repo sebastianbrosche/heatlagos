@@ -151,7 +151,7 @@ export default function HotYogaVsInfrared() {
           practice. It does not replace it.
         </p>
         <p>
-          If you are curious, the 3 classes for 30€ offer is the simplest way to
+          If you are curious, the one-time 3 classes for 30€ intro offer is the simplest way to
           feel the difference: three classes for 30€, same room. You will know
           within a few sessions whether infrared changes how you practice.
         </p>

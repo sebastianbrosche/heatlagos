@@ -192,9 +192,9 @@ const OFFERS: {
   priceValidUntil?: string;
 }[] = [
   {
-    name: "3 Classes for 30€",
+    name: "3 Classes for 30€ (One-Time Intro Offer)",
     price: "30",
-    description: "Three classes for 30€ (10€ per class). Valid 3 months.",
+    description: "One-time intro offer for new clients. Three classes for 30€ (10€ per class). Valid 3 months.",
   },
   {
     name: "12 Month Membership",
@@ -271,7 +271,7 @@ const FAQS = [
   {
     question: "Can I join a class while on holiday in Lagos?",
     answer:
-      "Yes. We offer single drop-ins, a 7-day Vacation Week pass, 2 weeks unlimited, and a 3 classes for 30€ offer. All make it easy to join while you are visiting Lagos, Luz, Burgau or Portimão.",
+      "Yes. We offer single drop-ins, a 7-day Vacation Week pass, 2 weeks unlimited, and a one-time 3 classes for 30€ intro offer. All make it easy to join while you are visiting Lagos, Luz, Burgau or Portimão.",
   },
 ];
 

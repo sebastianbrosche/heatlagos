@@ -175,7 +175,7 @@ export default function Page() {
         <section>
           <h2>How to start</h2>
           <p>
-            The 3 classes for 30€ offer is three classes for 30€ (10€ per class), valid 3 months, so you can try mobility plus Pilates or recovery and see
+            The one-time 3 classes for 30€ intro offer is three classes for 30€ (10€ per class), valid 3 months, so you can try mobility plus Pilates or recovery and see
             what fits. Visiting Lagos? The 7-day Vacation Week pass works
             for shorter trips. Or take a single drop-in.
           </p>

@@ -146,7 +146,7 @@ export default function BikramYogaLagosGuide() {
           you off.
         </p>
         <p>
-          If you want to try it, the 3 classes for 30€ offer covers three classes for 30€, so you can take Nadine&apos;s Tuesday Bikram class alongside
+          If you want to try it, the one-time 3 classes for 30€ intro offer covers three classes for 30€, so you can take Nadine&apos;s Tuesday Bikram class alongside
           Sculpt, Pilates or recovery and see how the traditional hot method
           compares. Full details and booking are on the{" "}
           <a href="/bikram-yoga-lagos">Bikram yoga at Heat Lagos</a> page.

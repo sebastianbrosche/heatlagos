@@ -63,7 +63,7 @@ export default function LagosWellnessVisitorGuide() {
         </p>
         <p>
           <strong>Visitor-friendly:</strong> Single drop-in €22. 7-day
-          Vacation Week €59 unlimited. 3 classes for 30€ offer. All classes in
+          Vacation Week €59 unlimited. one-time 3 classes for 30€ intro offer. All classes in
           English. Located on Avenida dos Descobrimentos, central Lagos.
         </p>
 

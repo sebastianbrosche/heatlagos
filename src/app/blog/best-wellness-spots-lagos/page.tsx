@@ -100,7 +100,7 @@ export default function BestWellnessSpotsLagos() {
           you get more from every stretch without forcing anything.
         </p>
         <p>
-          <strong>Price:</strong> 3 classes for 30€ (10€ per class, valid 3 months). Drop-in
+          <strong>Price:</strong> 3 classes for 30€, one-time intro offer for new clients (10€ per class, valid 3 months). Drop-in
           22 EUR. Vacation Week 59 EUR for 7 days. Monthly memberships from 95 EUR.
         </p>
         <p>

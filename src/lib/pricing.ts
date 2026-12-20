@@ -49,11 +49,11 @@ export const PLANS: Plan[] = [
   },
   {
     id: "cta-3for30",
-    name: "3 Classes for 30€",
+    name: "3 Classes for 30€ (One-Time Intro Offer)",
     price: "30€",
-    description: "Three classes for 30€, just 10€ per class. A simple way to try Heat.",
+    description: "One-time intro offer for new clients. Three classes for 30€, just 10€ per class.",
     highlight: true,
-    note: "3 classes / valid 3 months",
+    note: "One-time intro offer / 3 classes / valid 3 months",
     href: "https://backoffice.bsport.io/customer/payment/pass/808306/?membership=5821",
   },
   {

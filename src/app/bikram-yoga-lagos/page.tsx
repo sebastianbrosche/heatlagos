@@ -144,12 +144,12 @@ export default function Page() {
                 </span>
                 <div>
                   <span className="text-xs uppercase tracking-wider text-brand font-bold block mb-2">Intro Offer</span>
-                  <h3 className="font-serif text-2xl text-foreground">3 Classes for 30€</h3>
+                  <h3 className="font-serif text-2xl text-foreground">3 Classes for 30€: One-Time Intro Offer</h3>
                   <div className="my-6">
                     <span className="font-serif text-4xl text-foreground font-light">€30</span>
                   </div>
                   <p className="text-xs text-foreground/60 leading-relaxed font-light">
-                    Three classes for 30€ (10€ per class), valid 3 months. Explore Bikram, Sculpt, Pilates, and Yin to find your routine.
+                    One-time intro offer for new clients. Three classes for 30€ (10€ per class), valid 3 months. Explore Bikram, Sculpt, Pilates, and Yin to find your routine.
                   </p>
                 </div>
                 <a

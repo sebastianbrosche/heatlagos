@@ -175,7 +175,7 @@ export default function Page() {
         <section>
           <h2>How to start practising yoga with us</h2>
           <p>
-            The 3 classes for 30€ offer is the simplest way in: three classes for 30€ (10€ per class), valid 3 months, so you can try Flow, Power or Yin
+            The one-time 3 classes for 30€ intro offer is the simplest way in: three classes for 30€ (10€ per class), valid 3 months, so you can try Flow, Power or Yin
             and decide what works. If you are visiting, take a single
             drop-in or the 7-day Vacation Week pass. If yoga is already
             part of your life, a monthly membership makes it
