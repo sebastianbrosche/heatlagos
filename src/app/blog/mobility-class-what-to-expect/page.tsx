@@ -204,7 +204,7 @@ export default function MobilityClassWhatToExpect() {
         <p>
           Mobility classes are on the Heat Lagos timetable alongside Pilates,
           Sculpt, Yoga, and Recovery. The simplest way to try a mobility class
-          for the first time is our 2 for 1 intro offer at 22 euros: two
+          for the first time is our 3 classes for 30€ offer: two
           classes, valid 14 days.
         </p>
         <p>

@@ -81,7 +81,7 @@ export default function BoutiqueFitnessLagos() {
           demand is higher than standard classes.
         </p>
         <p>
-          <strong>Price:</strong> 2 for 1 intro offer 22 EUR (two classes, 14 days).
+          <strong>Price:</strong> 3 classes for 30€ (10€ per class, valid 3 months).
           Drop-in 22 EUR. Vacation Week 59 EUR for 7 days.
         </p>
         <p>

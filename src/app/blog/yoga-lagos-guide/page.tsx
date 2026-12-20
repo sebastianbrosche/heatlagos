@@ -76,8 +76,7 @@ export default function YogaLagosGuide() {
           heat makes a physical difference they can feel.
         </p>
         <p>
-          <strong>Pricing:</strong> Drop-in €22. 2 for 1 intro offer €22 (two
-          classes, 14 days). Vacation Week €59 for 7 days unlimited. Monthly
+          <strong>Pricing:</strong> Drop-in €22. 3 classes for 30€ (10€ per class, valid 3 months). Vacation Week €59 for 7 days unlimited. Monthly
           memberships from €95.
         </p>
         <p>

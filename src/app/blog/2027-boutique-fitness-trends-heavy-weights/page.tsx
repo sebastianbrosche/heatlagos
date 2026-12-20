@@ -123,7 +123,7 @@ export default function BoutiqueFitnessTrends2027() {
       <section>
         <h2>Trying it at Heat</h2>
         <p>
-          The 2 for 1 intro offer covers every class on the schedule. Take Pilates
+          The 3 classes for 30€ offer covers every class on the schedule. Take Pilates
           Strong next to Sculpt, standard Pilates and a recovery class. Decide after
           you have felt it, not after a pitch.
         </p>

@@ -132,7 +132,7 @@ export default function DigitalNomadYogaPilatesLagos() {
         </p>
         <p>
           <strong>Price:</strong> Drop-in 22 EUR. Vacation Week 59 EUR
-          (7 days unlimited). 2 for 1 intro offer 22 EUR (two classes).
+          (7 days unlimited). 3 classes for 30€ (10€ per class, valid 3 months).
           No membership required.
         </p>
         <p>
@@ -365,8 +365,7 @@ export default function DigitalNomadYogaPilatesLagos() {
         <p>
           <strong>Fitness budget:</strong> If you attend four classes per
           week at 22 EUR each, that is 88 EUR per week, or 352 EUR per month.
-          The Heat Lagos Vacation Week pass (59 EUR) or 2 for 1 intro
-          offer (22 EUR for two classes) reduces this significantly for
+          The Heat Lagos Vacation Week pass (59 EUR) or 3 classes for 30€ offer (10 EUR per class) reduces this significantly for
           short stays.
         </p>
         <p>

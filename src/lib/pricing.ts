@@ -39,15 +39,6 @@ export type Plan = {
  */
 export const PLANS: Plan[] = [
   {
-    id: "cta-2for1",
-    name: "2 for 1 Intro Offer",
-    price: "22€",
-    description: "Two classes for 22€. Valid 14 days. New students.",
-    note: "2 classes / 14 days",
-    highlight: true,
-    href: "https://backoffice.bsport.io/customer/payment/pass/751510/?membership=5821&force=true",
-  },
-  {
     id: "cta-2week",
     name: "2 Weeks Unlimited",
     price: "79€",
@@ -60,7 +51,8 @@ export const PLANS: Plan[] = [
     id: "cta-3for30",
     name: "3 Classes for 30€",
     price: "30€",
-    description: "Three classes for 30€. A simple way to try Heat.",
+    description: "Three classes for 30€, just 10€ per class. A simple way to try Heat.",
+    highlight: true,
     note: "3 classes / valid 3 months",
     href: "https://backoffice.bsport.io/customer/payment/pass/808306/?membership=5821",
   },

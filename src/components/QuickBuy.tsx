@@ -3,7 +3,7 @@ const ITEMS = [
     label: "Single Drop-in",
     price: "22€",
     desc: "One class, no commitment. Book your spot for any class on the schedule.",
-    // Same product as Memberships Single Drop-in (was 751510; keep one source of truth)
+    // Same product as Memberships Single Drop-in (keep one source of truth)
     href: "https://backoffice.bsport.io/customer/payment/pass/766017/?membership=5821&force=true",
     cta: "Buy drop-in",
   },

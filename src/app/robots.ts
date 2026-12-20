@@ -14,10 +14,6 @@ export default function robots(): MetadataRoute.Robots {
           "/api/",
           "/checkin",
           // Paid A/B landings: keep for ads, hide from organic crawl (Y4B-916)
-          "/hot-yoga-pilates-intro-offer-b",
-          "/hot-yoga-pilates-intro-offer-c",
-          "/hot-yoga-pilates-intro-offer-d",
-          "/hot-yoga-pilates-intro-offer-e",
           "/hot-yoga-pilates-vacation-b",
           "/hot-yoga-pilates-vacation-c",
           "/hot-yoga-pilates-vacation-d",

@@ -143,7 +143,7 @@ export default function Page() {
             </li>
             <li>
               <strong>Convenient passes.</strong> Single drop-in, 7-day
-              Vacation Week, 10-class pack and 2 for 1 intro offer all
+              Vacation Week, 10-class pack and 3 classes for 30€ offer all
               fit different trip lengths.
             </li>
           </ul>
@@ -182,8 +182,8 @@ export default function Page() {
           <p>
             Take a single drop-in class to see if Heat fits how you like
             to train, or buy the Vacation Week if you are here for seven
-            days or less. New to the studio? The 2 for 1 intro offer is
-            two classes for 22€, valid 14 days.
+            days or less. New to the studio? The 3 classes for 30€ offer is
+            just 10€ per class, valid 3 months.
           </p>
         </section>
       </SeoPageShell>

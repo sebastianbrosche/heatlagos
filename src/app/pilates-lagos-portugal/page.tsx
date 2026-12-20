@@ -165,8 +165,8 @@ export default function Page() {
         <section>
           <h2>How to start with Pilates at Heat</h2>
           <p>
-            New to the studio? The 2 for 1 intro offer is the easiest way
-            in: two classes for 22€, valid 14 days. Take Pilates plus a
+            New to the studio? The 3 classes for 30€ offer is the easiest way
+            in: three classes for 30€ (10€ per class), valid 3 months. Take Pilates plus a
             recovery session and decide what fits. Visiting Lagos? The
             Vacation Week pass gives you 7 days unlimited. Or take a
             single drop-in and decide afterwards.

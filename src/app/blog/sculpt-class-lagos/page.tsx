@@ -191,8 +191,8 @@ export default function SculptClassLagos() {
         <h2>How to book your first sculpt class in Lagos</h2>
         <p>
           Sculpt is available in the Heat Lagos timetable throughout the week.
-          The easiest way to try it is the 2 for 1 intro offer at 22 euros:
-          two classes, valid 14 days, including sculpt, Pilates, yoga, or
+          The easiest way to try it is the 3 classes for 30€ offer:
+          three classes for 10€ each, valid 3 months, including sculpt, Pilates, yoga, or
           mobility.
         </p>
         <p>

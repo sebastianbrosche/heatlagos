@@ -79,8 +79,7 @@ export default function FirstHotYogaClassLagos() {
           slower next time.
         </p>
         <p>
-          Ready when you are: book a single class or start with the 2 for 1
-          intro offer (two classes for 22€, valid 14 days) so you can try a
+          Ready when you are: book a single class or start with the 3 classes for 30€ offer (three classes for 30€ (10€ per class), valid 3 months) so you can try a
           couple of formats.
         </p>
       </section>

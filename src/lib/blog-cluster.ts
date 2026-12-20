@@ -28,8 +28,8 @@ export const LANDINGS = {
     label: "Bikram / 26&2 yoga with Nadine",
   },
   intro: {
-    href: "/hot-yoga-pilates-intro-offer",
-    label: "2 for 1 intro offer",
+    href: "/book",
+    label: "3 classes for 30€ offer",
   },
   blog: {
     href: "/blog",
