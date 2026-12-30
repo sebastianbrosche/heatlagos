@@ -13,6 +13,8 @@ export type Plan = {
   note?: string;
   /** Time-boxed promo line (Lisbon ISO with offset). Must match a live BSport coupon. */
   promo?: { text: string; from: string; until: string };
+  /** Hide the whole card from this Lisbon ISO time (time-boxed offer). */
+  showUntil?: string;
   href?: string;
 };
 
@@ -97,6 +99,22 @@ export const PLANS: Plan[] = [
       until: "2026-11-28T00:00:00+00:00",
     },
     href: "https://backoffice.bsport.io/customer/payment/pass/782779/?membership=5821&force=true",
+  },
+  {
+    // New Year's offer (Sebastian, Stine approved, 30 Dec 2026): 20 classes for 250€,
+    // normally 300€, from 30 Dec 2026 through 7 Jan 2027 Lisbon. BSport pass 835711,
+    // public, 20 credits, valid 6 months. After 7 Jan the card hides itself; the pass
+    // price then needs a decision (revert to 300€ or hide in BSport).
+    id: "cta-20class-newyear",
+    name: "20 Class Pass",
+    price: "250€",
+    wasPrice: "300€",
+    badge: "New Year's offer",
+    description:
+      "New Year's offer: 20 classes for 250€, normally 300€. Available through 7 January 2027.",
+    note: "Valid for 6 months",
+    showUntil: "2027-01-08T00:00:00+00:00",
+    href: "https://backoffice.bsport.io/customer/payment/pass/835711/?membership=5821&force=true",
   },
   {
     id: "cta-5class",

@@ -51,7 +51,7 @@ const GROUPS: Group[] = [
   {
     title: "Flexible",
     blurb: "No subscription. Pack or single class.",
-    ids: ["cta-5class", "cta-10class", "cta-drop-in"],
+    ids: ["cta-20class-newyear", "cta-5class", "cta-10class", "cta-drop-in"],
   },
 ];
 
@@ -160,9 +160,15 @@ export default function BookPage() {
                           : "max-w-md sm:grid-cols-1"
                       }`}
                     >
-                      {plans.map((plan) => (
-                        <OfferCard key={plan.id ?? plan.name} plan={plan} />
-                      ))}
+                      {plans.map((plan) =>
+                        plan.showUntil ? (
+                          <EarlyBirdGate key={plan.id ?? plan.name} until={plan.showUntil}>
+                            <OfferCard plan={plan} />
+                          </EarlyBirdGate>
+                        ) : (
+                          <OfferCard key={plan.id ?? plan.name} plan={plan} />
+                        ),
+                      )}
                     </div>
                   </div>
                 );

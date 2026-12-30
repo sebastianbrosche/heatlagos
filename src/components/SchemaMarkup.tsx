@@ -216,6 +216,13 @@ const OFFERS: {
     description: "One-off monthly unlimited, no subscription commitment.",
   },
   {
+    name: "20 Class Pass (New Year's offer)",
+    price: "250",
+    description:
+      "New Year's offer: 20 classes for 250€, normally 300€. Available through 7 January 2027. Valid for 6 months.",
+    priceValidUntil: "2027-01-07",
+  },
+  {
     name: "10 Class Package",
     price: "180",
     description: "Flexible 10-pack, valid for 3 months.",

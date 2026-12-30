@@ -1,5 +1,18 @@
+import type React from "react";
 import { PLANS } from "@/lib/pricing";
 import EarlyBirdGate from "./EarlyBirdGate";
+
+// Time-boxed cards (showUntil) hide after the cutoff. Other cards always render.
+function PlanVisibility({
+  until,
+  children,
+}: {
+  until?: string;
+  children: React.ReactNode;
+}) {
+  if (!until) return <>{children}</>;
+  return <EarlyBirdGate until={until}>{children}</EarlyBirdGate>;
+}
 
 export default function Memberships() {
   return (
@@ -24,6 +37,7 @@ export default function Memberships() {
 
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {PLANS.map((plan) => (
+            <PlanVisibility key={plan.name} until={plan.showUntil}>
             <article
               key={plan.name}
               className={`relative flex flex-col gap-3 rounded-2xl p-6 ring-1 transition-colors sm:gap-4 sm:p-7 ${
@@ -114,6 +128,7 @@ export default function Memberships() {
                 Join now
               </span>
             </article>
+            </PlanVisibility>
           ))}
         </div>
       </div>
